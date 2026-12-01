@@ -1,0 +1,13 @@
+set(DEPENDENT_MP_BIN2HEXpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz "c:/Program Files/Microchip/xc32/v6.00/bin/xc32-bin2hex.exe")
+set(DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmgc-cnano-dma-memory-vscode-harmony/default.elf)
+set(DEPENDENT_TARGET_DIRpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmgc-cnano-dma-memory-vscode-harmony)
+set(DEPENDENT_BYPRODUCTSpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}/${sourceFileNamepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}.c)
+add_custom_command(
+    OUTPUT ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}/${sourceFileNamepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}.c
+    COMMAND ${DEPENDENT_MP_BIN2HEXpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz} --image ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz} --image-generated-c ${sourceFileNamepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}.c --image-generated-h ${sourceFileNamepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}.h --image-copy-mode ${modepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz} --image-offset ${addresspic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz} 
+    WORKING_DIRECTORY ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}
+    DEPENDS ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz})
+add_custom_target(
+    dependent_produced_source_artifactpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz 
+    DEPENDS ${DEPENDENT_TARGET_DIRpic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}/${sourceFileNamepic32cmgc_cnano_dma_memory_vscode_harmony_default_4jd_LsCz}.c
+    )
